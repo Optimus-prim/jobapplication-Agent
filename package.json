@@ -1,0 +1,24 @@
+{
+  "name": "job-copilot",
+  "version": "1.0.0",
+  "description": "Weekend MVP for semi-automated job application workflow",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "ingest": "node ingest.js",
+    "score": "node score.js",
+    "build_packet": "node build_packet.js",
+    "prefill": "node prefill.js",
+    "notify": "node notify.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "form-data": "^4.0.0",
+    "marked": "^12.0.2",
+    "node-fetch": "^2.7.0",
+    "playwright": "^1.52.0"
+  }
+}

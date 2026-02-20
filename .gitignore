@@ -1,0 +1,10 @@
+node_modules/
+.env
+jobs.sqlite
+
+artifacts/resumes/*.pdf
+artifacts/resumes/*.md
+artifacts/mappings/*.mapping.md
+artifacts/screenshots/*.png
+
+npm-debug.log*
